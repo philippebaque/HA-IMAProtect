@@ -28,18 +28,25 @@ Plutôt que d’automatiser ou de contourner ces protections, cette intégration
 
 ## Installation sur Home Assistant
 
-### Méthode 1 : Via HACS (recommandée)
+### Méthode 1 : Via le Marketplace intégré (Home Assistant 2026.11+, recommandée)
 
-1. Ouvrez **HACS** dans Home Assistant.
-2. Allez dans **Intégrations**.
+Depuis Home Assistant **2026.11**, HACS est intégré nativement dans Home Assistant sous le nom **Marketplace** *(un compte GitHub connecté dans Home Assistant est requis pour les dépôts personnalisés)* :
+
+1. Dans Home Assistant, ouvrez **Paramètres → Marketplace**.
+2. Si ce n’est pas déjà fait, connectez votre compte GitHub lorsque Home Assistant vous y invite (nécessaire uniquement pour les dépôts personnalisés).
 3. Cliquez sur le menu **⋮** (en haut à droite) → **Dépôts personnalisés** (*Custom repositories*).
 4. Renseignez :
    - **Dépôt** : `https://github.com/philippebaque/HA-IMAProtect`
    - **Catégorie** : `Integration`
-5. Cliquez sur **Ajouter**, puis recherchez **IMA Protect** dans HACS et cliquez sur **Télécharger**.
-6. **Redémarrez Home Assistant** (*Paramètres → Système → Redémarrer*).
+5. Ajoutez le dépôt, recherchez **IMA Protect** et installez-le.
 
-### Méthode 2 : Installation manuelle
+### Méthode 2 : Via HACS (versions de Home Assistant < 2026.11)
+
+1. Ouvrez **HACS → Intégrations → ⋮ → Dépôts personnalisés**.
+2. Ajoutez `https://github.com/philippebaque/HA-IMAProtect` avec la catégorie **Integration**.
+3. Téléchargez **IMA Protect**, puis **redémarrez Home Assistant**.
+
+### Méthode 3 : Installation manuelle (sans Marketplace ni HACS)
 
 1. Téléchargez ce dépôt (ou cliquez sur **Code → Download ZIP** sur GitHub).
 2. Copiez le dossier `custom_components/imaprotect` dans le répertoire `config/custom_components/` de votre instance Home Assistant (via Samba, SSH, File Editor ou Studio Code Server) :
