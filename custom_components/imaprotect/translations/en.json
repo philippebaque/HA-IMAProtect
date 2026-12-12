@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IMA Protect Login",
+        "description": "Log in on imaprotect.com in your browser (with 'Remember me' checked), then paste the HTTP Cookie header from an authenticated request (e.g. management/status).",
+        "data": {
+          "cookies": "Full Cookie header",
+          "scan_interval": "Polling interval (seconds)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Renew IMA Protect session",
+        "description": "Your IMA Protect session has expired. Log in again in your browser and paste the new Cookie header.",
+        "data": {
+          "cookies": "New full Cookie header"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid cookies or expired session.",
+      "cannot_connect": "Unable to reach www.imaprotect.com.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This IMA Protect account is already configured.",
+      "reauth_successful": "IMA Protect session renewed successfully."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "IMA Protect Options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    }
+  }
+}

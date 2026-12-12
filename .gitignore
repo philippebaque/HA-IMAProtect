@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Captures réseau / secrets locaux
+*.har
+*_safe.json
+.env
+cookies.txt

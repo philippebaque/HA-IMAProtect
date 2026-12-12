@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connexion IMA Protect",
+        "description": "Connectez-vous sur imaprotect.com dans votre navigateur (avec « Se souvenir de moi »), puis collez la valeur de l'en-tête HTTP Cookie d'une requête authentifiée (ex. management/status).",
+        "data": {
+          "cookies": "En-tête Cookie complet",
+          "scan_interval": "Intervalle de rafraîchissement (secondes)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Renouveler la session IMA Protect",
+        "description": "Votre session IMA Protect a expiré. Reconnectez-vous dans votre navigateur et collez le nouvel en-tête Cookie.",
+        "data": {
+          "cookies": "Nouvel en-tête Cookie complet"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Cookies invalides ou session expirée.",
+      "cannot_connect": "Impossible de joindre www.imaprotect.com.",
+      "unknown": "Erreur inattendue."
+    },
+    "abort": {
+      "already_configured": "Ce compte IMA Protect est déjà configuré.",
+      "reauth_successful": "La session IMA Protect a été renouvelée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options IMA Protect",
+        "data": {
+          "scan_interval": "Intervalle de rafraîchissement (secondes)"
+        }
+      }
+    }
+  }
+}
